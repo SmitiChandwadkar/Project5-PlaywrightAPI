@@ -31,4 +31,4 @@ jobs:
 
     # Customize this step as needed
     - name: Build application
-      run: npm run build
+      run: npx run build
